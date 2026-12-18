@@ -8,7 +8,7 @@ import { useReveal } from '../hooks/useReveal.js';
 // import Mac2 from "../../dist/assets/Mac2.png";
 // import Phone2 from "../../dist/assets/Phone2.png";
 // import Macbook from "../../dist/assets/Macbook.png";
-// import Search from "../components/Search.jsx";
+import Search from "../components/Search.jsx";
 
 import Macstudio from "../assets/products/Macstudio.png";
 import Mac4 from "../assets/products/Mac4.png";
